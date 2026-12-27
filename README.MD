@@ -1,6 +1,6 @@
 # Vendor Invoice Browser Agent
 
-A local UK invoice collection and reconciliation agent that navigates billing portals or accepts uploaded files, masks bank and personal details under UK GDPR, checks nine digit GB VAT numbers against SQLite contract terms, and logs SHA256 audit records
+Local AI invoice agent built with Playwright, FastAPI, and Ollama to collect supplier bills, mask UK GDPR bank data, check GB VAT rules in SQLite, and log audit hashes
 
 
 ## Why I Built This
