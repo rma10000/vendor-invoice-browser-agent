@@ -66,7 +66,7 @@ uvicorn app:app --reload --port 8000
 ```
 
 
-### Re Running Later
+### Rerunning Later
 You only need to install packages and Chromium once. Next time, activate your environment and start the server directly
 
 
@@ -102,7 +102,7 @@ pytest -v && bandit -r agent.py app.py
 pytest -v; bandit -r agent.py app.py
 
 ```
-#### Verified expected outcome via `pytest` (offline suite using built-in rule fallback and temporary SQLite databases) and `bandit` (static Python security scan checking for hardcoded secrets, SQL injection, weak crptography, and unsafe file handling):
+#### Verified expected outcome via `pytest` (offline suite using built-in rule fallback and temporary SQLite databases) and `bandit` (static Python security scan checking for hardcoded secrets, SQL injection, weak cryptography, and unsafe file handling):
 
 ```text
 ============================= test session starts ==============================
