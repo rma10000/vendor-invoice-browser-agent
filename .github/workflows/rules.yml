@@ -1,4 +1,4 @@
-uk_vat:
+euk_vat:
   standard_rate: 0.20
   tolerance_gbp: 0.05
   vat_number_regex: "^GB[0-9]{9}$"
