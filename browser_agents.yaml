@@ -1,0 +1,11 @@
+uk_vat:
+  standard_rate: 0.20
+  tolerance_gbp: 0.05
+  vat_number_regex: "^GB[0-9]{9}$"
+
+gdpr:
+  retention_years: 6
+  pii_patterns:
+    sort_code: "\\b\\d{2}-\\d{2}-\\d{2}\\b"
+    account: "\\b\\d{8}\\b"
+    email: "[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\\.[a-zA-Z0-9-.]+"
