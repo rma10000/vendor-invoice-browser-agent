@@ -1,5 +1,7 @@
 # Vendor Invoice Browser Agent
 
+[![browser_agent](https://github.com/rma10000/vendor-invoice-browser-agent/actions/workflows/browser_agent.yaml/badge.svg)](https://github.com/rma10000/vendor-invoice-browser-agent/actions/workflows/browser_agent.yaml)
+
 Local AI invoice agent built with Playwright, FastAPI, and Ollama to collect supplier bills, mask UK GDPR bank data, check GB VAT rules in SQLite, and log audit hashes
 
 
